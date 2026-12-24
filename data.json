@@ -1,197 +1,206 @@
 {
-  "fetched_at": "2026-12-24T00:12:59.053916+00:00",
+  "fetched_at": "2026-12-24T23:15:12.188830+00:00",
   "hn": [
     {
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "points": 471,
-      "comments": 157,
-      "author": "ma2kx",
-      "time": "2026-12-23T06:27:34Z"
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "points": 1032,
+      "comments": 632,
+      "author": "theanonymousone",
+      "time": "2026-12-24T11:33:09Z"
     },
     {
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "points": 335,
-      "comments": 149,
-      "author": "stackghost",
-      "time": "2026-12-23T19:26:21Z"
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "points": 766,
+      "comments": 288,
+      "author": "jorispeeters",
+      "time": "2026-12-23T19:17:45Z"
     },
     {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "points": 312,
-      "comments": 153,
-      "author": "hubraumhugo",
-      "time": "2026-12-23T17:46:50Z"
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "points": 474,
+      "comments": 57,
+      "author": "abalashov",
+      "time": "2026-12-21T14:59:51Z"
     },
     {
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "points": 293,
-      "comments": 85,
-      "author": "erfanzar",
-      "time": "2026-12-23T13:43:24Z"
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "points": 404,
+      "comments": 169,
+      "author": "zacalot",
+      "time": "2026-12-24T20:02:13Z"
     },
     {
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "points": 98,
-      "comments": 51,
-      "author": "rtam07",
-      "time": "2026-12-23T19:56:25Z"
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "points": 370,
+      "comments": 173,
+      "author": "trollied",
+      "time": "2026-12-24T15:42:51Z"
     },
     {
-      "title": "Inference engineering for decision models",
-      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "points": 97,
-      "comments": 9,
-      "author": "philipkiely",
-      "time": "2026-12-23T17:15:15Z"
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "points": 94,
+      "comments": 34,
+      "author": "abixb",
+      "time": "2026-12-24T03:58:11Z"
     },
     {
-      "title": "The Tragedy of WebRTC",
-      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-      "points": 23,
-      "comments": 6,
-      "author": "Sean-Der",
-      "time": "2026-12-23T22:12:22Z"
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "url": "https://wikimile.com/",
+      "points": 42,
+      "comments": 17,
+      "author": "eric_khun",
+      "time": "2026-12-24T07:51:17Z"
     },
     {
-      "title": "Ono-Sendai Model 7",
-      "url": "https://runbeyondreality.com/",
-      "points": 11,
-      "comments": 4,
-      "author": "adrianhon",
-      "time": "2026-12-23T23:06:06Z"
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "points": 33,
+      "comments": 0,
+      "author": "tech234a",
+      "time": "2026-12-24T21:42:31Z"
+    },
+    {
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "points": 29,
+      "comments": 2,
+      "author": "DeepLogin",
+      "time": "2026-12-24T21:58:46Z"
     }
   ],
   "arxiv": [
     {
-      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-      "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained M",
-      "url": "http://arxiv.org/abs/2612.37744v1",
-      "published": "2026-12-22T18:59:11Z",
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the original procedure, a stand-alone task transposed t",
+      "url": "http://arxiv.org/abs/2612.39769v1",
+      "published": "2026-12-23T18:59:57Z",
       "categories": [
-        "cs.LG",
-        "cs.CV",
-        "cs.LG"
-      ]
-    },
-    {
-      "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
-      "summary": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined demographic bias and mitigation, integrated evaluations across model architectures, demographic classifiers, and prompting contexts remain limi",
-      "url": "http://arxiv.org/abs/2612.37735v1",
-      "published": "2026-12-22T18:57:35Z",
-      "categories": [
-        "cs.CV",
         "cs.AI",
+        "cs.CL",
         "cs.CY"
       ]
     },
     {
-      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-      "summary": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically w",
-      "url": "http://arxiv.org/abs/2612.37731v1",
-      "published": "2026-12-22T18:56:53Z",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds",
+      "url": "http://arxiv.org/abs/2612.39768v1",
+      "published": "2026-12-23T18:59:52Z",
       "categories": [
-        "cs.PL",
+        "cs.RO",
         "cs.AI",
+        "cs.RO"
+      ]
+    },
+    {
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, v",
+      "url": "http://arxiv.org/abs/2612.39766v1",
+      "published": "2026-12-23T18:59:41Z",
+      "categories": [
+        "cs.CL",
+        "cs.SE",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H2WA, a benchmark of 283 tasks",
+      "url": "http://arxiv.org/abs/2612.39754v1",
+      "published": "2026-12-23T18:58:02Z",
+      "categories": [
+        "cs.AI",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to ",
+      "url": "http://arxiv.org/abs/2612.39749v1",
+      "published": "2026-12-23T18:56:11Z",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+      "summary": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlowLyzer flow meter, also reported in concurrent work: when a flow direction holds a single packet, its",
+      "url": "http://arxiv.org/abs/2612.39747v1",
+      "published": "2026-12-23T18:54:28Z",
+      "categories": [
+        "cs.CR",
+        "cs.LG",
         "cs.CR"
       ]
     },
     {
-      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
-      "summary": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evaluation) of all 100K papers submitted to ICLR from 2017 to 2027 and track how the toolkit researchers use to solve technical challenges evolves over time. Surprisingly, decades-old statistical technique",
-      "url": "http://arxiv.org/abs/2612.37726v1",
-      "published": "2026-12-22T18:55:53Z",
+      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+      "summary": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it. Our agent combines a learned particle-filter state estimator with a reinforcement learning policy co",
+      "url": "http://arxiv.org/abs/2612.39744v1",
+      "published": "2026-12-23T18:53:43Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.RO"
+      ]
+    },
+    {
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: \\textit{(i)} apparent sparsity under low-precision representation, an",
+      "url": "http://arxiv.org/abs/2612.39741v1",
+      "published": "2026-12-23T18:53:21Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Harness, an open platform in which one harness turns a foundation model into a policy for any embodimen",
+      "url": "http://arxiv.org/abs/2612.39739v1",
+      "published": "2026-12-23T18:52:51Z",
       "categories": [
         "cs.AI",
-        "cs.CL",
+        "cs.CV",
         "cs.AI"
       ]
     },
     {
-      "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
-      "summary": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark biomarker histories before modeling residual event risk. The method aligns individual biomarker histories with age-indexed population templates through a weighted maximum mean discrepancy criterion betwe",
-      "url": "http://arxiv.org/abs/2612.37718v1",
-      "published": "2026-12-22T18:53:32Z",
+      "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+      "summary": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundaries and depends on transfer direction, concurrency, synchronization, and placement. Existing solutions lack visibility into cross-chiplet inte",
+      "url": "http://arxiv.org/abs/2612.39729v1",
+      "published": "2026-12-23T18:48:25Z",
       "categories": [
+        "cs.DC",
+        "cs.AR",
         "cs.LG"
       ]
     },
     {
-      "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
-      "summary": "Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework that uses the target model itself to verify the current proposal and draft next-round proposals in a single forward pass. Our framework equips the frozen target model with a LoRA adapter that enables parallel token drafting. Our key insight is that features already produced during drafting, such as dr",
-      "url": "http://arxiv.org/abs/2612.37709v1",
-      "published": "2026-12-22T18:51:19Z",
+      "title": "A harness for evaluating coding agents that build surrogate models",
+      "summary": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with coding agent software, such as Codex and Claude Code, provide the foundation to automate time-intensi",
+      "url": "http://arxiv.org/abs/2612.39727v1",
+      "published": "2026-12-23T18:47:43Z",
+      "categories": [
+        "cs.CE",
+        "cs.LG",
+        "cs.CE"
+      ]
+    },
+    {
+      "title": "Axisymmetry-informed Neural Operators",
+      "summary": "Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are limited in characterizing the diverse physical responses. In this work, we explore a complementary principle: directly constructing neural operators from known physical response structures. We instantiate this principle through axisymmetry, a common physical structure in which system re",
+      "url": "http://arxiv.org/abs/2612.39725v1",
+      "published": "2026-12-23T18:46:55Z",
       "categories": [
         "cs.LG",
         "cs.LG"
-      ]
-    },
-    {
-      "title": "VoxWM: A Self-Evolving Voxel World Model",
-      "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addres",
-      "url": "http://arxiv.org/abs/2612.37697v1",
-      "published": "2026-12-22T18:44:22Z",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG"
-      ]
-    },
-    {
-      "title": "Learning Conditional and Joint Transmitter Placement from City Maps",
-      "summary": "Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We instead train networks to place interacting transmitters directly from the city map, so that a new map needs no search beyond ranking a shortlist of candidates. We study adding a transmitter next to an existing one whose radio map is known (conditional placement) and placing two transmitters jointly. For ",
-      "url": "http://arxiv.org/abs/2612.37681v1",
-      "published": "2026-12-22T18:38:49Z",
-      "categories": [
-        "cs.LG",
-        "cs.NI",
-        "cs.LG"
-      ]
-    },
-    {
-      "title": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media",
-      "summary": "A surrogate for a localized source must predict how the entire solution field changes when the source moves. We study how to communicate the source position to a convolutional network that also receives a heterogeneous coefficient field. At each of five resolutions, we map the signed displacement from the source to each feature location into channelwise multipliers. We compare this construction with broadcasting a learned source vector at the same five sites in a quarter-turn equivariant archite",
-      "url": "http://arxiv.org/abs/2612.37678v1",
-      "published": "2026-12-22T18:37:30Z",
-      "categories": [
-        "cs.CV",
-        "cs.LG",
-        "cs.CV"
-      ]
-    },
-    {
-      "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
-      "summary": "Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because they had different information. We study responsibility in concurrent stochastic games with imperfect information, augmented with records of agents' perceptions. We separate causal contribution, measured by a Shapley-style counterfactual measure applied to policies and to individual acts on a reali",
-      "url": "http://arxiv.org/abs/2612.37674v1",
-      "published": "2026-12-22T18:36:09Z",
-      "categories": [
-        "cs.AI",
-        "cs.AI"
-      ]
-    },
-    {
-      "title": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths",
-      "summary": "Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target architecture by aligning layer representations, but rely on predefined layer correspondences when model depths differ. To relax this constraint, we extend these methods with a weighted formulation that assigns correspondence weights between source and target layers. For each target layer, these weights ",
-      "url": "http://arxiv.org/abs/2612.37670v1",
-      "published": "2026-12-22T18:35:22Z",
-      "categories": [
-        "cs.LG",
-        "cs.LG"
-      ]
-    },
-    {
-      "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
-      "summary": "Federated distillation enables collaborative learning across heterogeneous client models by exchanging soft labels on a shared proxy dataset. Advanced methods employ density-ratio estimators to learn each client's data distribution and filter out-of-distribution (OOD) proxy samples, adding a distribution-learning stage whose cost grows from linear to cubic with the number of samples, overloading resource-constrained edge platforms. We propose Fed-OOD, which applies post-hoc OOD detection to prox",
-      "url": "http://arxiv.org/abs/2612.37660v1",
-      "published": "2026-12-22T18:26:51Z",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.DC"
       ]
     }
   ]
