@@ -1,205 +1,203 @@
 {
-  "fetched_at": "2026-12-24T23:15:12.188830+00:00",
+  "fetched_at": "2026-12-25T23:15:11.367809+00:00",
   "hn": [
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "points": 1032,
-      "comments": 632,
-      "author": "theanonymousone",
-      "time": "2026-12-24T11:33:09Z"
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "points": 545,
+      "comments": 180,
+      "author": "tosh",
+      "time": "2026-12-25T13:35:44Z"
     },
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "points": 766,
-      "comments": 288,
-      "author": "jorispeeters",
-      "time": "2026-12-23T19:17:45Z"
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "points": 251,
+      "comments": 95,
+      "author": "ntnsndr",
+      "time": "2026-12-25T15:49:54Z"
     },
     {
-      "title": "Getting Started with Open Models",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "points": 474,
-      "comments": 57,
-      "author": "abalashov",
-      "time": "2026-12-21T14:59:51Z"
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "points": 229,
+      "comments": 159,
+      "author": "dmitriisn",
+      "time": "2026-12-25T15:34:21Z"
     },
     {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "points": 404,
-      "comments": 169,
-      "author": "zacalot",
-      "time": "2026-12-24T20:02:13Z"
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "points": 112,
+      "comments": 76,
+      "author": "enraged_camel",
+      "time": "2026-12-25T19:58:31Z"
     },
     {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "points": 370,
-      "comments": 173,
-      "author": "trollied",
-      "time": "2026-12-24T15:42:51Z"
-    },
-    {
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "points": 94,
-      "comments": 34,
-      "author": "abixb",
-      "time": "2026-12-24T03:58:11Z"
-    },
-    {
-      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-      "url": "https://wikimile.com/",
-      "points": 42,
-      "comments": 17,
-      "author": "eric_khun",
-      "time": "2026-12-24T07:51:17Z"
-    },
-    {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "points": 33,
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "points": 74,
       "comments": 0,
-      "author": "tech234a",
-      "time": "2026-12-24T21:42:31Z"
+      "author": "tosh",
+      "time": "2026-12-25T18:32:19Z"
     },
     {
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-      "points": 29,
-      "comments": 2,
-      "author": "DeepLogin",
-      "time": "2026-12-24T21:58:46Z"
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "points": 73,
+      "comments": 17,
+      "author": "aiNohY6g",
+      "time": "2026-12-25T20:26:59Z"
+    },
+    {
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "points": 54,
+      "comments": 6,
+      "author": "johnnysilicio",
+      "time": "2026-12-25T17:48:18Z"
+    },
+    {
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "points": 33,
+      "comments": 1,
+      "author": "saikatsg",
+      "time": "2026-12-25T17:35:19Z"
+    },
+    {
+      "title": "Recreation of the EIM-1 wedding alignment incident",
+      "url": "https://heartofthelake.art/",
+      "points": 22,
+      "comments": 17,
+      "author": "dr_hur",
+      "time": "2026-12-25T20:44:57Z"
     }
   ],
   "arxiv": [
     {
-      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-      "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the original procedure, a stand-alone task transposed t",
-      "url": "http://arxiv.org/abs/2612.39769v1",
-      "published": "2026-12-23T18:59:57Z",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world",
+      "url": "http://arxiv.org/abs/2612.41455v1",
+      "published": "2026-12-24T18:59:54Z",
       "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.CY"
-      ]
-    },
-    {
-      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds",
-      "url": "http://arxiv.org/abs/2612.39768v1",
-      "published": "2026-12-23T18:59:52Z",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.RO"
-      ]
-    },
-    {
-      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, v",
-      "url": "http://arxiv.org/abs/2612.39766v1",
-      "published": "2026-12-23T18:59:41Z",
-      "categories": [
-        "cs.CL",
-        "cs.SE",
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-      "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H2WA, a benchmark of 283 tasks",
-      "url": "http://arxiv.org/abs/2612.39754v1",
-      "published": "2026-12-23T18:58:02Z",
-      "categories": [
-        "cs.AI",
-        "cs.AI"
-      ]
-    },
-    {
-      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
-      "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to ",
-      "url": "http://arxiv.org/abs/2612.39749v1",
-      "published": "2026-12-23T18:56:11Z",
-      "categories": [
-        "cs.AI"
-      ]
-    },
-    {
-      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
-      "summary": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlowLyzer flow meter, also reported in concurrent work: when a flow direction holds a single packet, its",
-      "url": "http://arxiv.org/abs/2612.39747v1",
-      "published": "2026-12-23T18:54:28Z",
-      "categories": [
-        "cs.CR",
-        "cs.LG",
-        "cs.CR"
-      ]
-    },
-    {
-      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
-      "summary": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it. Our agent combines a learned particle-filter state estimator with a reinforcement learning policy co",
-      "url": "http://arxiv.org/abs/2612.39744v1",
-      "published": "2026-12-23T18:53:43Z",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.RO"
-      ]
-    },
-    {
-      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-      "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: \\textit{(i)} apparent sparsity under low-precision representation, an",
-      "url": "http://arxiv.org/abs/2612.39741v1",
-      "published": "2026-12-23T18:53:21Z",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "The Harness: One Agent Harness for Anything that Acts",
-      "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Harness, an open platform in which one harness turns a foundation model into a policy for any embodimen",
-      "url": "http://arxiv.org/abs/2612.39739v1",
-      "published": "2026-12-23T18:52:51Z",
-      "categories": [
-        "cs.AI",
         "cs.CV",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA a",
+      "url": "http://arxiv.org/abs/2612.41454v1",
+      "published": "2026-12-24T18:59:52Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests",
+      "url": "http://arxiv.org/abs/2612.41450v1",
+      "published": "2026-12-24T18:59:37Z",
+      "categories": [
+        "cs.CL",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Strongly Language-Centric Causal World Models",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is ",
+      "url": "http://arxiv.org/abs/2612.41447v1",
+      "published": "2026-12-24T18:59:21Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone ",
+      "url": "http://arxiv.org/abs/2612.41437v1",
+      "published": "2026-12-24T18:58:11Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.RO"
+      ]
+    },
+    {
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. Ramulus keeps each line of research in a ",
+      "url": "http://arxiv.org/abs/2612.41435v1",
+      "published": "2026-12-24T18:57:07Z",
+      "categories": [
+        "cs.AI",
         "cs.AI"
       ]
     },
     {
-      "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
-      "summary": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundaries and depends on transfer direction, concurrency, synchronization, and placement. Existing solutions lack visibility into cross-chiplet inte",
-      "url": "http://arxiv.org/abs/2612.39729v1",
-      "published": "2026-12-23T18:48:25Z",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, tr",
+      "url": "http://arxiv.org/abs/2612.41432v1",
+      "published": "2026-12-24T18:56:31Z",
       "categories": [
-        "cs.DC",
-        "cs.AR",
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+      "summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these biases, and how does training change them? We audit 20 decision models for seven biases, comparing ",
+      "url": "http://arxiv.org/abs/2612.41429v1",
+      "published": "2026-12-24T18:55:20Z",
+      "categories": [
+        "cs.CL",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candid",
+      "url": "http://arxiv.org/abs/2612.41428v1",
+      "published": "2026-12-24T18:55:17Z",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and aut",
+      "url": "http://arxiv.org/abs/2612.41423v1",
+      "published": "2026-12-24T18:54:27Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.DL"
+      ]
+    },
+    {
+      "title": "Learning to Trade Efficiently with Financial World Models",
+      "summary": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive an optimal compute allocation between task-agnostic predictive learning and task-specific policy le",
+      "url": "http://arxiv.org/abs/2612.41421v1",
+      "published": "2026-12-24T18:52:48Z",
+      "categories": [
+        "cs.LG",
         "cs.LG"
       ]
     },
     {
-      "title": "A harness for evaluating coding agents that build surrogate models",
-      "summary": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with coding agent software, such as Codex and Claude Code, provide the foundation to automate time-intensi",
-      "url": "http://arxiv.org/abs/2612.39727v1",
-      "published": "2026-12-23T18:47:43Z",
+      "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+      "summary": "We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimension-free anytime rate is $(\\log t)/t$ for both deterministic and stochastic subgradients.",
+      "url": "http://arxiv.org/abs/2612.41420v1",
+      "published": "2026-12-24T18:52:35Z",
       "categories": [
-        "cs.CE",
-        "cs.LG",
-        "cs.CE"
-      ]
-    },
-    {
-      "title": "Axisymmetry-informed Neural Operators",
-      "summary": "Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are limited in characterizing the diverse physical responses. In this work, we explore a complementary principle: directly constructing neural operators from known physical response structures. We instantiate this principle through axisymmetry, a common physical structure in which system re",
-      "url": "http://arxiv.org/abs/2612.39725v1",
-      "published": "2026-12-23T18:46:55Z",
-      "categories": [
-        "cs.LG",
         "cs.LG"
       ]
     }
