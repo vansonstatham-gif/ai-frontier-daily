@@ -1,77 +1,61 @@
 {
-  "fetched_at": "2026-12-25T23:15:11.367809+00:00",
+  "fetched_at": "2026-12-26T23:15:08.565140+00:00",
   "hn": [
     {
-      "title": "The Grug Brained Developer (2022)",
-      "url": "https://grugbrain.dev/",
-      "points": 545,
-      "comments": 180,
-      "author": "tosh",
-      "time": "2026-12-25T13:35:44Z"
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "points": 664,
+      "comments": 272,
+      "author": "ksec",
+      "time": "2026-12-26T16:19:19Z"
     },
     {
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "points": 251,
-      "comments": 95,
-      "author": "ntnsndr",
-      "time": "2026-12-25T15:49:54Z"
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "points": 169,
+      "comments": 181,
+      "author": "surprisetalk",
+      "time": "2026-12-26T06:21:09Z"
     },
     {
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "points": 229,
-      "comments": 159,
-      "author": "dmitriisn",
-      "time": "2026-12-25T15:34:21Z"
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "points": 136,
+      "comments": 23,
+      "author": "geox",
+      "time": "2026-12-26T06:07:48Z"
     },
     {
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "points": 112,
-      "comments": 76,
-      "author": "enraged_camel",
-      "time": "2026-12-25T19:58:31Z"
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "points": 127,
+      "comments": 49,
+      "author": "acossta",
+      "time": "2026-12-26T17:35:31Z"
     },
     {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "points": 74,
-      "comments": 0,
-      "author": "tosh",
-      "time": "2026-12-25T18:32:19Z"
+      "title": "CosyAI: Cooperative Self-Hosting",
+      "url": "https://cosyai.org/cooperative-self-hosting/",
+      "points": 86,
+      "comments": 30,
+      "author": "layer8",
+      "time": "2026-12-25T19:23:56Z"
     },
     {
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "points": 73,
-      "comments": 17,
-      "author": "aiNohY6g",
-      "time": "2026-12-25T20:26:59Z"
+      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "points": 81,
+      "comments": 14,
+      "author": "dguard",
+      "time": "2026-12-26T21:18:28Z"
     },
     {
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "points": 54,
-      "comments": 6,
-      "author": "johnnysilicio",
-      "time": "2026-12-25T17:48:18Z"
-    },
-    {
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "points": 33,
-      "comments": 1,
-      "author": "saikatsg",
-      "time": "2026-12-25T17:35:19Z"
-    },
-    {
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "url": "https://heartofthelake.art/",
-      "points": 22,
-      "comments": 17,
-      "author": "dr_hur",
-      "time": "2026-12-25T20:44:57Z"
+      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+      "url": "https://github.com/RavenscarAI/WholeChip",
+      "points": 12,
+      "comments": 2,
+      "author": "barnabycarter",
+      "time": "2026-12-26T21:03:07Z"
     }
   ],
   "arxiv": [
