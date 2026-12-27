@@ -1,61 +1,69 @@
 {
-  "fetched_at": "2026-12-26T23:15:08.565140+00:00",
+  "fetched_at": "2026-12-27T23:15:26.825475+00:00",
   "hn": [
     {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "points": 664,
-      "comments": 272,
-      "author": "ksec",
-      "time": "2026-12-26T16:19:19Z"
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "points": 481,
+      "comments": 245,
+      "author": "DeepLogin",
+      "time": "2026-12-27T09:16:39Z"
     },
     {
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "points": 169,
-      "comments": 181,
-      "author": "surprisetalk",
-      "time": "2026-12-26T06:21:09Z"
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "points": 398,
+      "comments": 78,
+      "author": "matthewmatthew",
+      "time": "2026-12-27T16:51:00Z"
     },
     {
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "points": 136,
-      "comments": 23,
-      "author": "geox",
-      "time": "2026-12-26T06:07:48Z"
-    },
-    {
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "points": 127,
-      "comments": 49,
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "points": 327,
+      "comments": 244,
       "author": "acossta",
-      "time": "2026-12-26T17:35:31Z"
+      "time": "2026-12-27T13:29:24Z"
     },
     {
-      "title": "CosyAI: Cooperative Self-Hosting",
-      "url": "https://cosyai.org/cooperative-self-hosting/",
-      "points": 86,
-      "comments": 30,
-      "author": "layer8",
-      "time": "2026-12-25T19:23:56Z"
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "points": 200,
+      "comments": 97,
+      "author": "sebastian_z",
+      "time": "2026-12-27T15:05:27Z"
     },
     {
-      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "points": 81,
-      "comments": 14,
-      "author": "dguard",
-      "time": "2026-12-26T21:18:28Z"
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "points": 133,
+      "comments": 69,
+      "author": "cs702",
+      "time": "2026-12-27T19:28:49Z"
     },
     {
-      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
-      "url": "https://github.com/RavenscarAI/WholeChip",
-      "points": 12,
-      "comments": 2,
-      "author": "barnabycarter",
-      "time": "2026-12-26T21:03:07Z"
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "points": 113,
+      "comments": 35,
+      "author": "gigatexal",
+      "time": "2026-12-24T12:27:54Z"
+    },
+    {
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "points": 32,
+      "comments": 24,
+      "author": "toomuchtodo",
+      "time": "2026-12-27T21:24:28Z"
+    },
+    {
+      "title": "My framework for AI-free game dev",
+      "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
+      "points": 6,
+      "comments": 0,
+      "author": "JayOtter",
+      "time": "2026-12-27T22:34:42Z"
     }
   ],
   "arxiv": [
