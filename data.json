@@ -1,69 +1,117 @@
 {
-  "fetched_at": "2026-12-27T23:15:26.825475+00:00",
+  "fetched_at": "2026-12-28T23:15:05.611625+00:00",
   "hn": [
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "points": 481,
-      "comments": 245,
-      "author": "DeepLogin",
-      "time": "2026-12-27T09:16:39Z"
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "points": 2798,
+      "comments": 745,
+      "author": "stefan_",
+      "time": "2026-12-28T02:32:15Z"
     },
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "points": 398,
-      "comments": 78,
-      "author": "matthewmatthew",
-      "time": "2026-12-27T16:51:00Z"
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "points": 1705,
+      "comments": 510,
+      "author": "helsinkiandrew",
+      "time": "2026-12-28T12:36:17Z"
     },
     {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "points": 327,
-      "comments": 244,
-      "author": "acossta",
-      "time": "2026-12-27T13:29:24Z"
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "points": 796,
+      "comments": 1876,
+      "author": "flexie",
+      "time": "2026-12-28T07:39:31Z"
     },
     {
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "points": 200,
-      "comments": 97,
-      "author": "sebastian_z",
-      "time": "2026-12-27T15:05:27Z"
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "points": 731,
+      "comments": 150,
+      "author": "hdjY28",
+      "time": "2026-12-28T20:36:07Z"
     },
     {
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "points": 133,
-      "comments": 69,
-      "author": "cs702",
-      "time": "2026-12-27T19:28:49Z"
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "points": 431,
+      "comments": 203,
+      "author": "LawnGnome",
+      "time": "2026-12-28T20:16:25Z"
     },
     {
-      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "points": 113,
-      "comments": 35,
-      "author": "gigatexal",
-      "time": "2026-12-24T12:27:54Z"
+      "title": "Check if Claude's trojan ran on your device",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "points": 415,
+      "comments": 134,
+      "author": "prototo3",
+      "time": "2026-12-28T20:36:56Z"
     },
     {
-      "title": "US AI Compute to More Than Quintuple by 2028",
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-      "points": 32,
-      "comments": 24,
-      "author": "toomuchtodo",
-      "time": "2026-12-27T21:24:28Z"
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "points": 208,
+      "comments": 54,
+      "author": "ChrisArchitect",
+      "time": "2026-12-28T19:39:32Z"
     },
     {
-      "title": "My framework for AI-free game dev",
-      "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
-      "points": 6,
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "points": 180,
+      "comments": 44,
+      "author": "tiangolo",
+      "time": "2026-12-28T12:43:26Z"
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "points": 171,
+      "comments": 73,
+      "author": "airhangerf15",
+      "time": "2026-12-28T19:51:59Z"
+    },
+    {
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "points": 142,
+      "comments": 15,
+      "author": "hdjY28",
+      "time": "2026-12-28T20:39:57Z"
+    },
+    {
+      "title": "Biology won't fall to AI the way math did",
+      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+      "points": 92,
+      "comments": 147,
+      "author": "riskcomplex",
+      "time": "2026-12-26T19:49:28Z"
+    },
+    {
+      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+      "points": 76,
+      "comments": 14,
+      "author": "Jimmc414",
+      "time": "2026-12-28T20:39:24Z"
+    },
+    {
+      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+      "points": 14,
+      "comments": 1,
+      "author": "alignedinstitut",
+      "time": "2026-12-28T20:15:36Z"
+    },
+    {
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "points": 10,
       "comments": 0,
-      "author": "JayOtter",
-      "time": "2026-12-27T22:34:42Z"
+      "author": "Reubend",
+      "time": "2026-12-28T21:28:47Z"
     }
   ],
   "arxiv": [
