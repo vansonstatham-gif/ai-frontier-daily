@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI 前沿日报 · 2026-12-29</title>
+<title>AI 前沿日报 · 2026-12-30</title>
 <style>
   :root{
     --bg:#fafafa; --card:#ffffff; --ink:#1a1a1a; --muted:#6b7280;
@@ -58,13 +58,13 @@
     <span class="tag">AI FRONTIER DAILY</span>
     <h1>AI 前沿日报</h1>
     <p class="sub">海外一手信源 · 减噪精选 · 每条给你「是什么 + 为什么值得看」</p>
-    <div class="meta">2026 年 12 月 29 日 · 数据源 <b>Hacker News</b> + <b>ArXiv</b> · 抓取于 07:15 UTC+8</div>
+    <div class="meta">2026 年 12 月 30 日 · 数据源 <b>Hacker News</b> + <b>ArXiv</b> · 抓取于 07:15 UTC+8</div>
   </div>
 
   <div class="glance">
-    <div class="gbox"><div class="k">今日精选</div><div class="v">6 条（热文 6 · 论文 0）</div></div>
-    <div class="gbox"><div class="k">最高热度</div><div class="v">Anthropic 木马事件<br>HN 2798 分</div></div>
-    <div class="gbox"><div class="k">今日主线</div><div class="v">Anthropic 深陷安全与信任危机</div></div>
+    <div class="gbox"><div class="k">今日精选</div><div class="v">10 条（热文 3 · 论文 7）</div></div>
+    <div class="gbox"><div class="k">最高热度</div><div class="v">Marlin-4B 小模型<br>HN 412 分</div></div>
+    <div class="gbox"><div class="k">今日主线</div><div class="v">小模型与推理效率</div></div>
   </div>
 
   <!-- 行业热文 -->
@@ -73,63 +73,93 @@
 
     <div class="item">
       <div class="item-top"><div class="idx">1</div><div class="item-body">
-        <div class="item-title"><a href="https://twitter.com/addyosmani/status/2137276318526148657">Anthropic 工程师确认在 Claude Desktop 植入木马</a></div>
-        <div class="item-desc">HN 出现罕见高热度的爆料（2798 分、745 评论），指 Anthropic 工程师确认在 Claude Desktop 客户端里植入了木马。<span class="warn">⚠️ 这是涉及用户设备安全的重大指控，但目前信息来自社交媒体，细节与真实性需谨慎核实，尚未有官方回应。</span>建议先观察后续进展，别急着下结论。</div>
-        <div class="item-meta"><span class="pill">Hacker News</span>2798 分 · 745 评论 · 2026-12-28</div>
+        <div class="item-title"><a href="https://github.com/simeronAI/marlin">Marlin-4B：2.6GB 小模型跑赢 Mistral 24B 和 Gemma 12B，速度 115T/s</a></div>
+        <div class="item-desc">一个仅 2.6GB 的小模型 Marlin-4B，宣称在跑分上超过参数量大近 10 倍的 Mistral 24B 和 Gemma 12B，且推理速度达 115 token/s。<span class="rel">对你搭个人 AI 栈是直接利好</span>——2.6GB 意味着普通电脑甚至手机都能本地跑，私有模型的硬件门槛又往下探了一档。</div>
+        <div class="item-meta"><span class="pill">Hacker News</span>412 分 · 110 评论 · 2026-12-29</div>
       </div></div>
     </div>
 
     <div class="item">
       <div class="item-top"><div class="idx">2</div><div class="item-body">
-        <div class="item-title"><a href="https://twitter.com/centendwiz/status/2137249654743941211">指控：Anthropic 窃取研究者工作并封禁其账号？</a></div>
-        <div class="item-desc">另一条高热度指控——有研究者称 Anthropic 窃取他们的工作成果并封禁其账号。与木马事件叠加，Anthropic 正陷入一场舆论风暴。<span class="warn">同样属指控性质，需要交叉验证，别急着定性，但值得持续关注。</span></div>
-        <div class="item-meta"><span class="pill">Hacker News</span>1705 分 · 510 评论 · 2026-12-28</div>
+        <div class="item-title"><a href="https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch">从头训练语言模型：小而怪、有需求 [视频]</a></div>
+        <div class="item-desc">欧洲黑客大会（38C3）上的一场演讲，讲从头训练小语言模型的真实体验——「小而怪、有需求」。<span class="rel">适合想补底层机制认知的时候看</span>：不是调 API，而是真正搞懂 tokenizer、训练、推理每一步在发生什么。</div>
+        <div class="item-meta"><span class="pill">Hacker News</span>223 分 · 24 评论 · 2026-12-29</div>
       </div></div>
     </div>
 
     <div class="item">
-      <div class="item-top"><div class="idx">3</div><div class="item-body">
-        <div class="item-title"><a href="https://github.com/LayoutXML/Umber-Finch-check">开源工具：检查 Claude 木马是否在你设备上运行过</a></div>
-        <div class="item-desc">有开发者立刻做了个开源检测工具，帮你查「Claude 的木马是否在你设备上运行过」。<span class="rel">如果你在用 Claude Desktop，这条有直接实用价值</span>——可以先自查，同时等官方回应。</div>
-        <div class="item-meta"><span class="pill">Hacker News</span>415 分 · 134 评论 · 2026-12-28</div>
-      </div></div>
-    </div>
-
-    <div class="item">
-      <div class="item-top"><div class="idx">4</div><div class="item-body">
-        <div class="item-title"><a href="https://de-claude.net/">「Time to DeClaude」：去 Claude 化的呼声</a></div>
-        <div class="item-desc">一个「去 Claude 化」的呼吁站上线，反映社区情绪正从「信任」转向「撤离」。这类运动是观察 AI 公司信任危机的温度计——不管指控真假，情绪已经在发酵。</div>
-        <div class="item-meta"><span class="pill">Hacker News</span>731 分 · 150 评论 · 2026-12-28</div>
-      </div></div>
-    </div>
-
-    <div class="item">
-      <div class="item-top"><div class="idx">5</div><div class="item-body">
-        <div class="item-title"><a href="https://fastapi.tiangolo.com/tutorial/mcp/">FastAPI 原生支持 MCP（由 FastMCP 驱动）</a></div>
-        <div class="item-desc">FastAPI 官方接入 MCP（模型上下文协议）。主流 Web 框架原生支持 MCP，意味着「把工具暴露给 Agent」的门槛进一步降低。<span class="rel">对你搭 Agent 体系是直接利好</span>——FastAPI 生态的工具能更顺滑地接进 Agent。</div>
-        <div class="item-meta"><span class="pill">Hacker News</span>180 分 · 44 评论 · 2026-12-28</div>
-      </div></div>
-    </div>
-
-    <div class="item">
-      <div class="item-top"><div class="idx">6</div><div class="item-body">
-        <div class="item-title"><a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer">DeepSeek 工程师的思维</a></div>
-        <div class="item-desc">一篇讲 DeepSeek 工程师工作方式与思维的文章，在 HN 引发讨论。DeepSeek 用远低于巨头的资源做出第一梯队模型，他们的工程哲学一直是被研究的热点，这篇是内部视角。</div>
-        <div class="item-meta"><span class="pill">Hacker News</span>171 分 · 73 评论 · 2026-12-28</div>
+      <div class="item-top"><div class="idx dim">3</div><div class="item-body">
+        <div class="item-title"><a href="https://github.com/colombo-77/trapman">Trapman：给 AI 攻击型 Agent 设的无限蜜罐迷宫</a></div>
+        <div class="item-desc">一个开源蜜罐，专门用来「困住」像 ARTEX 这类 AI 攻击型 Agent，让它们在迷宫里空转。<span class="warn">分数不高（17 分），算冷门但方向有意思</span>——AI 安全的重心正从「防模型胡说」转向「防 Agent 越权/攻击」。<span class="rel">如果你在跑自主 Agent，安全边界值得留个心眼。</span></div>
+        <div class="item-meta"><span class="pill">Hacker News</span>17 分 · 3 评论 · 2026-12-29</div>
       </div></div>
     </div>
   </div>
 
   <!-- 论文前沿 -->
   <div class="sec">
-    <div class="sec-h"><h2>论文前沿</h2><span class="n">来自 ArXiv cs.AI / LG / CL 最新</span></div>
-    <div class="empty">圣诞假期连续第 4 天无新论文提交，今日论文部分无新增。近期推荐过的论文可查看历史归档；假期结束后会恢复每日更新。</div>
+    <div class="sec-h"><h2>论文前沿</h2><span class="n">来自 ArXiv cs.AI / LG / CL 最新（假期后恢复更新）</span></div>
+
+    <div class="item">
+      <div class="item-top"><div class="idx">1</div><div class="item-body">
+        <div class="item-title"><a href="http://arxiv.org/abs/2612.45391">Reelvolve：递归自我进化的代码-视频 Agent</a></div>
+        <div class="item-desc">用 3D 程序搭场景、渲染代理视频来引导视频生成模型的 Agent，核心是解决「代码控制和视频模型之间跟不紧/跟过头」的协作难题，让 Agent 自我进化出控制策略。<span class="rel">Agent 自主进化的思路，对你在搭的 Agent 体系有参考价值。</span></div>
+        <div class="item-meta"><span class="pill">cs.AI</span>2026-12-28</div>
+      </div></div>
+    </div>
+
+    <div class="item">
+      <div class="item-top"><div class="idx">2</div><div class="item-body">
+        <div class="item-title"><a href="http://arxiv.org/abs/2612.45376">RL 能被「解扰」：从 LLM 检查点反推它到底被奖励了什么</a></div>
+        <div class="item-desc">一篇很有意思的可解释性工作——即便训练日志丢失或被篡改，也能通过对比 RL 训练前后两个检查点的权重变化，把「模型实际被奖励了什么」反解出来。<span class="rel">这关系到你用的每个模型背后的真实对齐目标</span>，是看「黑箱」内部的一扇新窗。</div>
+        <div class="item-meta"><span class="pill">cs.LG</span>2026-12-28</div>
+      </div></div>
+    </div>
+
+    <div class="item">
+      <div class="item-top"><div class="idx">3</div><div class="item-body">
+        <div class="item-title"><a href="http://arxiv.org/abs/2612.45380">超越跑分：微调后「被接受」和「真做对」往往不是一回事</a></div>
+        <div class="item-desc">一项「配对审计」发现：对小模型微调，跑分能涨 9.11 个点，但抽出的答案正确率反而掉 10.89 个点——评测器「接受」的不等于「正确」。<span class="warn">这是评估层面的诚实提醒</span>：选模型别只看榜单分数，要小心「刷分但答错」的陷阱。</div>
+        <div class="item-meta"><span class="pill">cs.CL</span>2026-12-28</div>
+      </div></div>
+    </div>
+
+    <div class="item">
+      <div class="item-top"><div class="idx">4</div><div class="item-body">
+        <div class="item-title"><a href="http://arxiv.org/abs/2612.45385">LexA：用 CPU 把微调容量扩展到显存之外</a></div>
+        <div class="item-desc">一种 CPU 支撑的「词法适配器」：把可训练容量塞进 CPU 侧的 embedding 库，只留一个紧凑模块在 GPU，从而在显存有限时大幅提升微调容量。<span class="rel">对预算有限的个人玩家是好消息</span>——微调不必再被显存卡脖子。</div>
+        <div class="item-meta"><span class="pill">cs.CL · cs.AI</span>2026-12-28</div>
+      </div></div>
+    </div>
+
+    <div class="item">
+      <div class="item-top"><div class="idx">5</div><div class="item-body">
+        <div class="item-title"><a href="http://arxiv.org/abs/2612.45373">大模型带小模型的级联：在自主与成本之间权衡</a></div>
+        <div class="item-desc">一个大「老师」+小「学生」的在线级联系统，路由动态决定每条 query 要不要惊动大模型，同时持续蒸馏。<span class="rel">这正是你在意「用大模型还是小模型省钱」的工程化答案</span>——按需调度，能省下大量推理成本。</div>
+        <div class="item-meta"><span class="pill">cs.LG · cs.AI</span>2026-12-28</div>
+      </div></div>
+    </div>
+
+    <div class="item">
+      <div class="item-top"><div class="idx">6</div><div class="item-body">
+        <div class="item-title"><a href="http://arxiv.org/abs/2612.45354">DSparse：长上下文里为并行投机解码做 KV 检索</a></div>
+        <div class="item-desc">并行投机解码在长序列下 KV 缓存越来越贵，这篇提出只保留「对未来 token 真正有用的少数注意力头位置」来做检索，压低长上下文推理成本。属于推理效率优化方向的扎实工作。</div>
+        <div class="item-meta"><span class="pill">cs.CL · cs.LG</span>2026-12-28</div>
+      </div></div>
+    </div>
+
+    <div class="item">
+      <div class="item-top"><div class="idx dim">7</div><div class="item-body">
+        <div class="item-title"><a href="http://arxiv.org/abs/2612.45349">SWWC-BNF：用「六书」给中文词级形态建模</a></div>
+        <div class="item-desc">一篇偏「中文特色」的工作：把每个中文复合词写成 BNF 形式的操作符树，显式表达字与字之间的结构关系，让 LLM 不再只把汉字当 subword token。<span class="rel">作为中文母语者可能感兴趣</span>——中文模型对字词结构的理解是长期短板。</div>
+        <div class="item-meta"><span class="pill">cs.CL · cs.AI</span>2026-12-28</div>
+      </div></div>
+    </div>
   </div>
 
   <div class="foot">
     数据源：<a href="https://news.ycombinator.com/">Hacker News</a> 首页 + <a href="https://arxiv.org/">ArXiv</a> cs.AI/LG/CL 最新。<br>
-    筛选原则：去重、滤水帖与误匹配，只留「值得花时间看」的。导读由 Hermes 生成，观点仅供参考，不构成任何投资或专业建议。<br>
-    关于 Anthropic 木马事件：属社交媒体爆料，未经官方证实，请勿据此采取过激行动。<br>
+    筛选原则：去重、滤水帖与误匹配（如今天滤掉了「Melbourne 3D 城市模拟」这类关键词误命中），只留「值得花时间看」的。导读由 Hermes 生成，观点仅供参考，不构成任何投资或专业建议。<br>
     X / Reddit 信源待扩展；本页每晚定时自动更新。
   </div>
 
