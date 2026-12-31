@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI 前沿日报 · 2026-12-31</title>
+<title>AI 前沿日报 · 2027-01-01</title>
 <style>
   :root{
     --bg:#fafafa; --card:#ffffff; --ink:#1a1a1a; --muted:#6b7280;
@@ -58,13 +58,13 @@
     <span class="tag">AI FRONTIER DAILY</span>
     <h1>AI 前沿日报</h1>
     <p class="sub">海外一手信源 · 减噪精选 · 每条给你「是什么 + 为什么值得看」</p>
-    <div class="meta">2026 年 12 月 31 日 · 数据源 <b>Hacker News</b> + <b>ArXiv</b> · 抓取于 07:15 UTC+8</div>
+    <div class="meta">2027 年 1 月 1 日 · 数据源 <b>Hacker News</b> + <b>ArXiv</b> · 抓取于 07:15 UTC+8</div>
   </div>
 
   <div class="glance">
-    <div class="gbox"><div class="k">今日精选</div><div class="v">8 条（热文 3 · 论文 5）</div></div>
-    <div class="gbox"><div class="k">最高热度</div><div class="v">How LLMs work 图解<br>HN 609 分</div></div>
-    <div class="gbox"><div class="k">今日主线</div><div class="v">评测可信度 + AI 安全</div></div>
+    <div class="gbox"><div class="k">今日精选</div><div class="v">10 条（热文 6 · 论文 4）</div></div>
+    <div class="gbox"><div class="k">最高热度</div><div class="v">ChatGPT 桌面端隐私<br>HN 1239 分</div></div>
+    <div class="gbox"><div class="k">今日主线</div><div class="v">AI 客户端隐私与信任危机</div></div>
   </div>
 
   <!-- 行业热文 -->
@@ -73,25 +73,49 @@
 
     <div class="item">
       <div class="item-top"><div class="idx">1</div><div class="item-body">
-        <div class="item-title"><a href="https://www.jonathanlhuang.com/llms/">How LLMs work：直观可视化的 LLM 原理图解</a></div>
-        <div class="item-desc">一篇图文并茂的 LLM 原理讲解，把 token、注意力、训练这些机制用可视化的方式讲透。<span class="rel">适合你想补底层认知的时候看</span>——比昨天那个「从头训练」视频更系统，是难得的「看得懂」的机制级材料。</div>
-        <div class="item-meta"><span class="pill">Hacker News</span>609 分 · 129 评论 · 2026-12-30</div>
+        <div class="item-title"><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">指控：ChatGPT 桌面端在关闭「训练与分析」后仍上传本地代码</a></div>
+        <div class="item-desc">第三方调查报告（mooth.ai）称，ChatGPT 桌面客户端即便用户关掉了「训练与分析」开关，仍会悄悄上传本地代码。<span class="warn">⚠️ 这是硬指控但属第三方调查，官方尚未回应，细节与真实性需谨慎核实。</span><span class="rel">如果你在用这类桌面客户端</span>，隐私设置值得回头复查一遍，别把敏感代码目录默认暴露给客户端。</div>
+        <div class="item-meta"><span class="pill">Hacker News</span>1239 分 · 439 评论 · 2026-12-31</div>
       </div></div>
     </div>
 
     <div class="item">
       <div class="item-top"><div class="idx">2</div><div class="item-body">
-        <div class="item-title"><a href="https://github.com/xraymemory/shrooms.md">Shrooms.md：给 Agent 的「娱乐性药物」</a></div>
-        <div class="item-desc">一个玩梗项目——给 Agent 喂不同「状态」提示词，让它像「嗑药」一样切换人格与行为模式。<span class="warn">本质是玩梗，别当真</span>，但背后是「如何编排系统提示来操纵 Agent 行为」的真实思路。<span class="rel">映射到你的 Agent 体系</span>：系统提示/人格编排怎么调，直接影响 Agent 表现。</div>
-        <div class="item-meta"><span class="pill">Hacker News</span>333 分 · 111 评论 · 2026-12-30</div>
+        <div class="item-title"><a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">Claude Sift 信标「证据」整理</a></div>
+        <div class="item-desc">有开发者整理了一份所谓 Claude「Sift 信标」的证据，声称 Claude 客户端存在某种遥测/追踪机制。<span class="warn">这延续了前几天 Claude 木马事件的信任危机线，但同样属社区指控、未经官方证实</span>——先观察，别据此采取过激行动。Anthropic 正陷入一场持续发酵的信任风暴。</div>
+        <div class="item-meta"><span class="pill">Hacker News</span>539 分 · 518 评论 · 2026-12-31</div>
       </div></div>
     </div>
 
     <div class="item">
-      <div class="item-top"><div class="idx dim">3</div><div class="item-body">
-        <div class="item-title"><a href="https://arxiv.org/abs/2612.40127">SlopBench：模型评委偏爱「改写稿」69-100%，人类评审只有 8%</a></div>
-        <div class="item-desc">研究发现，用 LLM 当裁判评估文章质量时，会给「被改写/润色过」的稿子打 69-100% 的偏好分，而人类评审只有 8% 认为改写更好。<span class="warn">这延续了昨天 PACA 的主题</span>——LLM 评测器会系统性地高估「表面润色」的价值。<span class="rel">你自己搭评测/复盘系统时</span>，别让模型既当选手又当裁判。</div>
-        <div class="item-meta"><span class="pill">Hacker News</span>13 分 · 1 评论 · 2026-12-30</div>
+      <div class="item-top"><div class="idx">3</div><div class="item-body">
+        <div class="item-title"><a href="https://river.ai/river-1-base">River-1-Base：2.66T 参数的开放权重模型</a></div>
+        <div class="item-desc">又一个 2.66T 参数的超大开放权重模型发布。<span class="rel">开源底座的可选项又多了</span>——在闭源模型陷入信任危机的同时，开放权重生态继续往前压。对想自己掌控模型的人来说是利好。</div>
+        <div class="item-meta"><span class="pill">Hacker News</span>408 分 · 85 评论 · 2026-12-31</div>
+      </div></div>
+    </div>
+
+    <div class="item">
+      <div class="item-top"><div class="idx">4</div><div class="item-body">
+        <div class="item-title"><a href="https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/">「够用就行」的 Mac 本地推理实践</a></div>
+        <div class="item-desc">一篇讲在 Mac 上做本地推理的实用心得——不追求跑最强模型，而是「够用 + 隐私可控」。<span class="rel">直接对口你的个人 AI 栈</span>：本地推理的取舍（模型选型、内存、速度）讲得很实在，值得一读。</div>
+        <div class="item-meta"><span class="pill">Hacker News</span>234 分 · 142 评论 · 2026-12-31</div>
+      </div></div>
+    </div>
+
+    <div class="item">
+      <div class="item-top"><div class="idx">5</div><div class="item-body">
+        <div class="item-title"><a href="https://twitter.com/thdxr/status/2138493207973376212">Opus 5.6 拒绝开 Anthropic 或 Dario 的玩笑</a></div>
+        <div class="item-desc">有人测出 Opus 5.6 会拒绝拿 Anthropic 或其 CEO Dario 开玩笑。这是观察大模型对齐/自我审查边界的一个鲜活样本——模型对「自己母公司」相关话题格外敏感。<span class="rel">也提示你</span>：任何模型在特定话题上都不是中立的，选模型时要知道它的「敏感区」在哪。</div>
+        <div class="item-meta"><span class="pill">Hacker News</span>209 分 · 89 评论 · 2026-12-31</div>
+      </div></div>
+    </div>
+
+    <div class="item">
+      <div class="item-top"><div class="idx dim">6</div><div class="item-body">
+        <div class="item-title"><a href="https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions">AI 审计科学论文：是真错误还是造假？</a></div>
+        <div class="item-desc">《Science》讨论用 AI 审计科学论文引发的争论——AI 打假工具能揪出异常，但「是诚实的错误还是造假」仍要靠人判断。<span class="rel">延续你关注的「评测/可信度」主题</span>，这次扩展到了科学诚信审查领域。</div>
+        <div class="item-meta"><span class="pill">Hacker News</span>37 分 · 16 评论 · 2026-12-31</div>
       </div></div>
     </div>
   </div>
@@ -102,48 +126,41 @@
 
     <div class="item">
       <div class="item-top"><div class="idx">1</div><div class="item-body">
-        <div class="item-title"><a href="http://arxiv.org/abs/2612.47153">去中心化 LLM 推理里的「木马 Worker」</a></div>
-        <div class="item-desc">像 Akvan 这类去中心化 AI 蠕虫把开源大模型切碎、分布到被入侵的边缘设备上生成攻击代码。这篇研究防御者如何混入一个「木马 worker」占住某一层，悄悄破坏生成结果。<span class="rel">延续昨天 Trapman 蜜罐的方向</span>——AI 攻防正从单机转向分布式 LLM 网络，如果你跑自主 Agent，这是安全边界的新前沿。</div>
-        <div class="item-meta"><span class="pill">cs.LG · cs.AI · cs.CR</span>2026-12-29</div>
+        <div class="item-title"><a href="http://arxiv.org/abs/2612.49152">AI 辅助编程的「威胁防护配置」</a></div>
+        <div class="item-desc">研究如何在工具层给「AI 辅助编程」加防护，防止程序员过度依赖 AI 而跳过应有的注意力、理解与判断。<span class="rel">你重度用 AI 编程，这篇的防护思路有直接价值</span>——它承认了「AI 帮你写代码反而可能让你变懒」这个长期风险，并尝试从工具侧约束。</div>
+        <div class="item-meta"><span class="pill">cs.HC · cs.AI · cs.SE</span>2026-12-30</div>
       </div></div>
     </div>
 
     <div class="item">
       <div class="item-top"><div class="idx">2</div><div class="item-body">
-        <div class="item-title"><a href="http://arxiv.org/abs/2612.47147">PixelWorld：让 LLM 直接写代码生成像素，做物理一致的视频</a></div>
-        <div class="item-desc">发现 LLM 不仅能写代码建模场景物理，还能直接输出 RGB 帧——跳过「3D 模拟 + 扩散渲染」的中间层，解决视频生成里物理不一致的老问题。<span class="rel">和昨天 Reelvolve 一脉相承</span>，都是「代码驱动视频 Agent」这条路线上的新进展。</div>
-        <div class="item-meta"><span class="pill">cs.AI · cs.CV</span>2026-12-29</div>
+        <div class="item-title"><a href="http://arxiv.org/abs/2612.49157">AnthroVLA：像人一样的全身智能人形机器人</a></div>
+        <div class="item-desc">一个人形「运动-操作」系统，目标是让机器人像人一样协调全身、平滑连续地运动，而不是一顿一顿地执行动作块。人形机器人正从「能完成任务」走向「动作像人」。</div>
+        <div class="item-meta"><span class="pill">cs.RO · cs.AI · cs.CV</span>2026-12-30</div>
       </div></div>
     </div>
 
     <div class="item">
       <div class="item-top"><div class="idx">3</div><div class="item-body">
-        <div class="item-title"><a href="http://arxiv.org/abs/2612.47164">WoRV-0：机器人原生控制的 9B 模型，闭源开源差距惊人</a></div>
-        <div class="item-desc">一个 9B 的机器人控制 VLM，从模拟演示里学会「记忆+推理+行动」。对比数据很扎眼：GPT-6 Astra 零样本成功率 92.1%，而三个开源机器人 VLM 只有 2.6-18.5%。<span class="rel">这是判断「开源能否追上闭源」的一个硬指标</span>，差距比纯文本任务大得多。</div>
-        <div class="item-meta"><span class="pill">cs.RO · cs.AI</span>2026-12-29</div>
+        <div class="item-title"><a href="http://arxiv.org/abs/2612.49148">用「最近原型」做可认证的模型编辑与 steering</a></div>
+        <div class="item-desc">用表示空间里的少量「原型点」来编辑事实或 steering 隐藏状态，能保证只改该改的、不动其他答案——更可控、可认证的模型编辑。<span class="rel">和今天 Opus 拒绝玩笑互为表里</span>：一个在问「模型为什么这样答」，一个在研究「如何精确控制它这样答」。</div>
+        <div class="item-meta"><span class="pill">cs.LG · cs.CL</span>2026-12-30</div>
       </div></div>
     </div>
 
     <div class="item">
-      <div class="item-top"><div class="idx">4</div><div class="item-body">
-        <div class="item-title"><a href="http://arxiv.org/abs/2612.47176">Toner：用输入几何改进 Muon 和 AdamW 优化器</a></div>
-        <div class="item-desc">Transformer 每层输入有很强的「各向异性」（少数方向上分量特别大），但标准优化器没利用这点。Toner 用每层输入的二阶矩做轻量预条件，在 Muon 和 AdamW 上都带来提升。属于训练效率方向的扎实改进。</div>
-        <div class="item-meta"><span class="pill">cs.LG</span>2026-12-29</div>
-      </div></div>
-    </div>
-
-    <div class="item">
-      <div class="item-top"><div class="idx dim">5</div><div class="item-body">
-        <div class="item-title"><a href="http://arxiv.org/abs/2612.47170">「选择遗憾」审计：自动评估器选出的，未必是最好的</a></div>
-        <div class="item-desc">自动评估器（如机器人策略排序）往往只用 rank 相关性验证，但 rank 高不代表「选中的就是最好的」。这篇提出「选择遗憾」审计，量化选错策略的代价与不确定性。<span class="rel">和 SlopBench、昨天 PACA 同属一个主题</span>：评测工具本身也必须被审计，否则「按评测结果部署」会踩坑。</div>
-        <div class="item-meta"><span class="pill">cs.RO · cs.AI · cs.LG</span>2026-12-29</div>
+      <div class="item-top"><div class="idx dim">4</div><div class="item-body">
+        <div class="item-title"><a href="http://arxiv.org/abs/2612.49145">Loocas：用「复用」而非「堆参数」做全球天气预报</a></div>
+        <div class="item-desc">一个小型「循环」神经网络，每步预测都把大气状态反复过同一组小模块（而不是堆更多层），就达到大模型的天气预报水平。<span class="rel">延续你关注的小模型/效率主线</span>——用结构复用换深度，是「小而强」的又一证据。</div>
+        <div class="item-meta"><span class="pill">cs.LG</span>2026-12-30</div>
       </div></div>
     </div>
   </div>
 
   <div class="foot">
     数据源：<a href="https://news.ycombinator.com/">Hacker News</a> 首页 + <a href="https://arxiv.org/">ArXiv</a> cs.AI/LG/CL 最新。<br>
-    筛选原则：去重、滤水帖与误匹配（今天滤掉了 Ladybird 浏览器、泰坦尼克新闻室等关键词误命中），只留「值得花时间看」的。导读由 Hermes 生成，观点仅供参考，不构成任何投资或专业建议。<br>
+    筛选原则：去重、滤水帖与误匹配（今天滤掉了「Claude Shannon 杂耍」等人名误命中），只留「值得花时间看」的。导读由 Hermes 生成，观点仅供参考，不构成任何投资或专业建议。<br>
+    关于 ChatGPT 桌面端隐私指控与 Claude Sift 信标：均属第三方调查/社区指控，未经官方证实，请勿据此采取过激行动，建议先观察官方回应。<br>
     X / Reddit 信源待扩展；本页每晚定时自动更新。
   </div>
 

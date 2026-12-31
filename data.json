@@ -1,186 +1,205 @@
 {
-  "fetched_at": "2026-12-30T23:15:06.365387+00:00",
+  "fetched_at": "2026-12-31T23:15:04.776371+00:00",
   "hn": [
     {
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "points": 808,
-      "comments": 401,
-      "author": "frabjoused",
-      "time": "2026-12-30T16:50:14Z"
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "points": 1239,
+      "comments": 439,
+      "author": "ff00rr",
+      "time": "2026-12-31T15:01:25Z"
     },
     {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "points": 609,
-      "comments": 129,
-      "author": "jonathanhuang",
-      "time": "2026-12-30T16:38:29Z"
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "points": 539,
+      "comments": 518,
+      "author": "saaaaaam",
+      "time": "2026-12-31T16:22:24Z"
     },
     {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "points": 333,
-      "comments": 111,
-      "author": "idempotent_",
-      "time": "2026-12-30T16:34:35Z"
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "points": 408,
+      "comments": 85,
+      "author": "jasondavies",
+      "time": "2026-12-31T18:35:42Z"
     },
     {
-      "title": "A rare portrait of the newsroom on the night the Titanic sank",
-      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-      "points": 163,
-      "comments": 109,
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "points": 234,
+      "comments": 142,
+      "author": "nwcs",
+      "time": "2026-12-31T14:04:36Z"
+    },
+    {
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "points": 209,
+      "comments": 89,
+      "author": "babelfish",
+      "time": "2026-12-31T21:12:35Z"
+    },
+    {
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "points": 125,
+      "comments": 90,
       "author": "bookofjoe",
-      "time": "2026-12-27T20:21:44Z"
+      "time": "2026-12-29T13:33:18Z"
     },
     {
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-      "points": 75,
-      "comments": 10,
-      "author": "upofadown",
-      "time": "2026-12-30T21:55:29Z"
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "points": 37,
+      "comments": 16,
+      "author": "EA-3167",
+      "time": "2026-12-31T22:05:10Z"
     },
     {
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "points": 45,
-      "comments": 21,
-      "author": "jjeremycai",
-      "time": "2026-12-30T19:16:35Z"
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "points": 16,
+      "comments": 4,
+      "author": "Michelangelo11",
+      "time": "2026-12-31T22:05:00Z"
     },
     {
-      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
-      "url": "https://arxiv.org/abs/2612.40127",
-      "points": 13,
-      "comments": 1,
-      "author": "stinger",
-      "time": "2026-12-30T22:34:47Z"
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "points": 4,
+      "comments": 0,
+      "author": "gregsadetsky",
+      "time": "2026-12-31T22:05:00Z"
     }
   ],
   "arxiv": [
     {
-      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
-      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive bias",
-      "url": "http://arxiv.org/abs/2612.47187v1",
-      "published": "2026-12-29T18:59:37Z",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.LG"
-      ]
-    },
-    {
-      "title": "Toner: Improving Muon and AdamW with Input Geometry",
-      "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer's running input second moment to construct updates in transformed coordinates where layer inputs are better conditioned and map them back to the original weights. Applied to Muon (M",
-      "url": "http://arxiv.org/abs/2612.47176v1",
-      "published": "2026-12-29T18:55:38Z",
-      "categories": [
-        "cs.LG",
-        "cs.LG"
-      ]
-    },
-    {
-      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
-      "summary": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints off the training set? If every combined field gives all training examples positive weight, as under Gaussian label noise, then fixed positive mixtures and fixed affine combinations of two fields, guid",
-      "url": "http://arxiv.org/abs/2612.47173v1",
-      "published": "2026-12-29T18:54:34Z",
-      "categories": [
-        "cs.LG",
-        "cs.LG"
-      ]
-    },
-    {
-      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under a human reference), and the uncertainty of both the regret and the reference. We apply it to eight ",
-      "url": "http://arxiv.org/abs/2612.47170v1",
-      "published": "2026-12-29T18:53:44Z",
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains t",
+      "url": "http://arxiv.org/abs/2612.49157v1",
+      "published": "2026-12-30T18:59:49Z",
       "categories": [
         "cs.RO",
         "cs.AI",
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+      "summary": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a motor decoder that generalizes to novel brains across species without fine-tuning. By combining in-context estimation with population functional inversion, PANEA ada",
+      "url": "http://arxiv.org/abs/2612.49156v1",
+      "published": "2026-12-30T18:59:37Z",
+      "categories": [
         "cs.LG"
       ]
     },
     {
-      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
-      "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains also limits comparisons of SSL objectives across different types of sequential data. We introduce a benchmark spanning 12 datasets, four domains, and 42 dataset-task settings. Using this benchmark, we evaluate seven SSL ",
-      "url": "http://arxiv.org/abs/2612.47169v1",
-      "published": "2026-12-29T18:53:31Z",
+      "title": "Threat Protection Configuration for AI-Assisted Programming",
+      "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control ",
+      "url": "http://arxiv.org/abs/2612.49152v1",
+      "published": "2026-12-30T18:58:26Z",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    {
+      "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+      "summary": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoders can use these mipmaps to predict 3D bounding boxes directly from the weights of the implicit neural representation. To study this at scale, we fit 12,491 Tri-MipRF models to real-world Objectron sce",
+      "url": "http://arxiv.org/abs/2612.49149v1",
+      "published": "2026-12-30T18:58:13Z",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Steering and certified editing with nearest prototypes",
+      "summary": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brings out the new answer. A vector is added only where a text's representation comes close to a stored point, and it is the vector of the nearest one. Each point's radius is half its distance to the closest reference text wh",
+      "url": "http://arxiv.org/abs/2612.49148v1",
+      "published": "2026-12-30T18:58:07Z",
       "categories": [
         "cs.LG",
+        "cs.CL",
         "cs.LG"
       ]
     },
     {
-      "title": "Poisson Limits of Bernoulli Bandits",
-      "summary": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad class of randomized policies in a discrete-time Bernoulli bandit can be approximated by those of corresponding policies in a continuous-time Poisson bandit. In the limiting model, cumulative reward is driven by Poisson pro",
-      "url": "http://arxiv.org/abs/2612.47167v1",
-      "published": "2026-12-29T18:52:23Z",
+      "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+      "summary": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned model can also gain depth by reuse. In every forecast step, Loocas passes the state of the atmosphere four times through the same few blocks: two Transformer blocks that connect all p",
+      "url": "http://arxiv.org/abs/2612.49145v1",
+      "published": "2026-12-30T18:57:17Z",
       "categories": [
         "cs.LG"
       ]
     },
     {
-      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-      "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adapt",
-      "url": "http://arxiv.org/abs/2612.47164v1",
-      "published": "2026-12-29T18:51:40Z",
+      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "summary": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic extensions, provide high visual quality and real-time rendering capabilities, but their deployment over mobile networks remains constrained by large data volumes, reconstruction complexity,and st",
+      "url": "http://arxiv.org/abs/2612.49141v1",
+      "published": "2026-12-30T18:57:00Z",
+      "categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.NI"
+      ]
+    },
+    {
+      "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
+      "summary": "Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out. FocusBranch tackles this problem by branch-and-bound over nodes, i.e., sets of perturbed images, and verifies more instances than earlier tools. However, its evaluation took hundreds of GPU-hours and still left 12% of the instances unresolved. We present FocusBranch 2,",
+      "url": "http://arxiv.org/abs/2612.49125v1",
+      "published": "2026-12-30T18:52:48Z",
+      "categories": [
+        "cs.LG",
+        "cs.LO",
+        "cs.SE"
+      ]
+    },
+    {
+      "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+      "summary": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums bounded transformations of individual observations and adds Laplace noise calibrated to the transformation's range. As the number of independent centers grows with fixed proportions of each $(n_i,\\varepsilon_i)$ pair, we maxi",
+      "url": "http://arxiv.org/abs/2612.49124v1",
+      "published": "2026-12-30T18:52:35Z",
+      "categories": [
+        "cs.AI",
+        "cs.SI"
+      ]
+    },
+    {
+      "title": "An Optimal Memory Lower Bound for Learning Parity with Noise",
+      "summary": "In the parity learning problem, an unknown vector $x\\in\\mathbb{F}_2^n$ is to be recovered from a stream of random linear equations in $x$. In a seminal paper, Raz (FOCS 2016) proved that every learner requires $Ω(n^2)$ bits of memory or $2^{Ω(n)}$ equations. Garg, Kothari, Liu, and Raz (RANDOM 2021) considered the fundamental problem of learning parity with noise, where each equation is correct with probability $(1+ε)/2$. They proved a lower bound of $Ω(n^2/ε)$ bits of memory or $2^{Ω(n)}$ equat",
+      "url": "http://arxiv.org/abs/2612.49123v1",
+      "published": "2026-12-30T18:52:30Z",
+      "categories": [
+        "cs.CC",
+        "cs.CR",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
+      "summary": "Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which makes them hard to compare and benchmark. We present GraphSim, a PyTorch library in which these GNN models share one common pipeline with interchangeable graph buil",
+      "url": "http://arxiv.org/abs/2612.49119v1",
+      "published": "2026-12-30T18:51:43Z",
       "categories": [
         "cs.RO",
-        "cs.AI",
+        "cs.LG",
         "cs.RO"
       ]
     },
     {
-      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
-      "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, Fe",
-      "url": "http://arxiv.org/abs/2612.47157v1",
-      "published": "2026-12-29T18:48:09Z",
+      "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
+      "summary": "A single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU. Most existing methods do so by backpropagating through a learned world model or a differentiable simulator. In this report, we show that model-free off-policy reinforcement learning can do the same without a world model or simulator gradients. We present QMimic, which scales up HE-FastSAC, a recent off-policy method, and uses a simplified motion sampler. On the 129,514 motions of BON",
+      "url": "http://arxiv.org/abs/2612.49114v1",
+      "published": "2026-12-30T18:50:47Z",
       "categories": [
+        "cs.RO",
         "cs.LG",
-        "cs.AI",
-        "cs.LG"
-      ]
-    },
-    {
-      "title": "Trojan Workers in Decentralized LLM Inference",
-      "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers. We test whether a Trojan worker can evade those monitors and still achieve de",
-      "url": "http://arxiv.org/abs/2612.47153v1",
-      "published": "2026-12-29T18:47:22Z",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CR"
-      ]
-    },
-    {
-      "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
-      "summary": "Diffusion models denoise data across many noise levels. Which levels must be learned accurately, and how do errors at different levels affect generation? We answer both questions for discrete sequences satisfying a discrete log-Sobolev inequality (LSI) with constant $C$. When scores come from a single model law, we prove that Gaussian score error at one low level can be exponentially small while model and data remain far apart, whereas integrating it over a finite band controls the KL divergence",
-      "url": "http://arxiv.org/abs/2612.47148v1",
-      "published": "2026-12-29T18:44:15Z",
-      "categories": [
-        "cs.LG"
-      ]
-    },
-    {
-      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-      "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we int",
-      "url": "http://arxiv.org/abs/2612.47147v1",
-      "published": "2026-12-29T18:44:12Z",
-      "categories": [
-        "cs.AI",
-        "cs.CV",
-        "cs.AI"
-      ]
-    },
-    {
-      "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
-      "summary": "Accurate energy load forecasting is essential for the reliable and cost-effective operation of modern power systems. The increasing availability of energy consumption data from distributed sources, such as smart meters and IoT devices, offers opportunities to improve forecasting accuracy. However, aggregating sensitive data for centralized model training raises privacy concerns. Federated learning (FL) addresses this challenge by enabling model training across distributed clients without sharing",
-      "url": "http://arxiv.org/abs/2612.47137v1",
-      "published": "2026-12-29T18:35:46Z",
-      "categories": [
-        "cs.LG",
-        "cs.LG"
+        "cs.RO"
       ]
     }
   ]
